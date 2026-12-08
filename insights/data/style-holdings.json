@@ -1,247 +1,247 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-08",
  "funds": {
   "SPY": [
    {
     "t": "AAPL",
     "name": "Apple Inc",
-    "w": 7.700690000000001
+    "w": 8.15136
    },
    {
     "t": "NVDA",
     "name": "NVIDIA Corp",
-    "w": 7.582319999999999
+    "w": 5.8246899999999995
    },
    {
     "t": "MSFT",
     "name": "Microsoft Corp",
-    "w": 5.93322
+    "w": 5.707940000000001
    },
    {
     "t": "AMZN",
     "name": "Amazon.com Inc",
-    "w": 3.6118799999999998
+    "w": 4.0069498
    },
    {
     "t": "GOOGL",
     "name": "Alphabet Inc Class A",
-    "w": 2.5140800000000003
+    "w": 2.73293
    }
   ],
   "RSP": [
    {
     "t": "MRNA",
     "name": "Moderna Inc",
-    "w": 0.31998
+    "w": 0.35352997999999997
    },
    {
     "t": "PTC",
     "name": "PTC Inc",
-    "w": 0.29691
+    "w": 0.29981
+   },
+   {
+    "t": "IDXX",
+    "name": "IDEXX Laboratories Inc",
+    "w": 0.27070001
    },
    {
     "t": "ACN",
     "name": "Accenture PLC Class A",
-    "w": 0.28747999999999996
+    "w": 0.26657
    },
    {
-    "t": "IT",
-    "name": "Gartner Inc",
-    "w": 0.26385
-   },
-   {
-    "t": "HAS",
-    "name": "Hasbro Inc",
-    "w": 0.26188002
+    "t": "APP",
+    "name": "AppLovin Corp Ordinary Shares - Class A",
+    "w": 0.26359002000000004
    }
   ],
   "IVW": [
    {
     "t": "NVDA",
     "name": "NVIDIA Corp",
-    "w": 14.194989999999999
+    "w": 11.1515194
    },
    {
     "t": "MSFT",
     "name": "Microsoft Corp",
-    "w": 11.10845
+    "w": 10.92805
    },
    {
     "t": "AAPL",
     "name": "Apple Inc",
-    "w": 7.208290000000001
+    "w": 7.802960000000001
    },
    {
     "t": "GOOGL",
     "name": "Alphabet Inc Class A",
-    "w": 4.7068402
+    "w": 5.23184
    },
    {
     "t": "AVGO",
     "name": "Broadcom Inc",
-    "w": 4.44672
+    "w": 4.6605803
    }
   ],
   "IVE": [
    {
     "t": "AAPL",
     "name": "Apple Inc",
-    "w": 8.2479894
+    "w": 8.53071
    },
    {
     "t": "AMZN",
     "name": "Amazon.com Inc",
-    "w": 3.6366500000000004
+    "w": 3.94192
    },
    {
     "t": "XOM",
     "name": "ExxonMobil Holdings Corp",
-    "w": 2.5252901000000003
+    "w": 2.1930499
    },
    {
     "t": "WMT",
     "name": "Walmart Inc",
-    "w": 1.80528
+    "w": 1.91369
    },
    {
-    "t": "CVX",
-    "name": "Chevron Corp",
-    "w": 1.5262
+    "t": "COST",
+    "name": "Costco Wholesale Corp",
+    "w": 1.5813199999999998
    }
   ],
   "IWM": [
    {
     "t": "GKOS",
     "name": "Glaukos Corp",
-    "w": 0.46017
-   },
-   {
-    "t": "BTSG",
-    "name": "BrightSpring Health Services Inc",
-    "w": 0.37843
+    "w": 0.52128
    },
    {
     "t": "FROG",
     "name": "JFrog Ltd Ordinary Shares",
-    "w": 0.34616
+    "w": 0.44012
    },
    {
-    "t": "TWST",
-    "name": "Twist Bioscience Corp",
-    "w": 0.33997
+    "t": "BTSG",
+    "name": "BrightSpring Health Services Inc",
+    "w": 0.38420002
    },
    {
-    "t": "MOG-A",
-    "name": "Moog Inc Class A",
-    "w": 0.3375
+    "t": "HZN",
+    "name": "Bright Horizon Energy Corp",
+    "w": 0.38393
+   },
+   {
+    "t": "KYMR",
+    "name": "Kymera Therapeutics Inc Ordinary Shares",
+    "w": 0.37342
    }
   ],
   "MTUM": [
    {
     "t": "AMD",
     "name": "Advanced Micro Devices Inc",
-    "w": 5.75506
-   },
-   {
-    "t": "MU",
-    "name": "Micron Technology Inc",
-    "w": 5.02093
+    "w": 5.4325600000000005
    },
    {
     "t": "JNJ",
     "name": "Johnson & Johnson",
-    "w": 3.69519
+    "w": 4.18257
+   },
+   {
+    "t": "MU",
+    "name": "Micron Technology Inc",
+    "w": 4.120299999999999
    },
    {
     "t": "CSCO",
     "name": "Cisco Systems Inc",
-    "w": 3.6031
+    "w": 3.75521
    },
    {
     "t": "XOM",
     "name": "ExxonMobil Holdings Corp",
-    "w": 3.2446900000000003
+    "w": 3.1153701
    }
   ],
   "QUAL": [
    {
-    "t": "MSFT",
-    "name": "Microsoft Corp",
-    "w": 7.97425
+    "t": "NVDA",
+    "name": "NVIDIA Corp",
+    "w": 6.7463999999999995
    },
    {
     "t": "AAPL",
     "name": "Apple Inc",
-    "w": 7.35183
-   },
-   {
-    "t": "NVDA",
-    "name": "NVIDIA Corp",
-    "w": 5.91608
-   },
-   {
-    "t": "LLY",
-    "name": "Eli Lilly and Co",
-    "w": 4.48207
-   },
-   {
-    "t": "META",
-    "name": "Meta Platforms Inc Class A",
-    "w": 4.0398102
-   }
-  ],
-  "USMV": [
-   {
-    "t": "XOM",
-    "name": "ExxonMobil Holdings Corp",
-    "w": 1.60894
+    "w": 6.70544
    },
    {
     "t": "MSFT",
     "name": "Microsoft Corp",
-    "w": 1.5853099999999998
+    "w": 6.39908
+   },
+   {
+    "t": "LLY",
+    "name": "Eli Lilly and Co",
+    "w": 4.21357
+   },
+   {
+    "t": "META",
+    "name": "Meta Platforms Inc Class A",
+    "w": 3.9263199999999996
+   }
+  ],
+  "USMV": [
+   {
+    "t": "MSI",
+    "name": "Motorola Solutions Inc",
+    "w": 1.6771999999999998
    },
    {
     "t": "CB",
     "name": "Chubb Ltd",
-    "w": 1.5367
-   },
-   {
-    "t": "MSI",
-    "name": "Motorola Solutions Inc",
-    "w": 1.5038299
+    "w": 1.61793
    },
    {
     "t": "BRK-B",
     "name": "Berkshire Hathaway Inc Class B",
-    "w": 1.49847
+    "w": 1.61414
+   },
+   {
+    "t": "MCK",
+    "name": "McKesson Corp",
+    "w": 1.6016800000000002
+   },
+   {
+    "t": "WELL",
+    "name": "Welltower Inc",
+    "w": 1.56788
    }
   ],
   "SCHD": [
    {
-    "t": "TXN",
-    "name": "Texas Instruments Inc",
-    "w": 4.57825
-   },
-   {
-    "t": "COP",
-    "name": "ConocoPhillips",
-    "w": 4.34774
-   },
-   {
-    "t": "CVX",
-    "name": "Chevron Corp",
-    "w": 4.3122303
-   },
-   {
     "t": "PG",
     "name": "Procter & Gamble Co",
-    "w": 4.24353
+    "w": 4.5671802
+   },
+   {
+    "t": "HD",
+    "name": "The Home Depot Inc",
+    "w": 4.435249799999999
+   },
+   {
+    "t": "TXN",
+    "name": "Texas Instruments Inc",
+    "w": 4.31496
    },
    {
     "t": "KO",
     "name": "Coca-Cola Co",
-    "w": 4.1342802
+    "w": 4.30577
+   },
+   {
+    "t": "AMGN",
+    "name": "Amgen Inc",
+    "w": 4.1759900000000005
    }
   ]
  }
