@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22",
+ "asOf": "2026-12-29",
  "funds": {
   "SPY": [
    {
@@ -138,29 +138,29 @@
   ],
   "MTUM": [
    {
-    "t": "AMD",
-    "name": "Advanced Micro Devices Inc",
-    "w": 5.4325600000000005
-   },
-   {
-    "t": "JNJ",
-    "name": "Johnson & Johnson",
-    "w": 4.18257
-   },
-   {
-    "t": "MU",
-    "name": "Micron Technology Inc",
-    "w": 4.120299999999999
-   },
-   {
-    "t": "CSCO",
-    "name": "Cisco Systems Inc",
-    "w": 3.75521
+    "t": "LLY",
+    "name": "Eli Lilly and Co",
+    "w": 4.58883
    },
    {
     "t": "XOM",
     "name": "ExxonMobil Holdings Corp",
-    "w": 3.1153701
+    "w": 4.57683
+   },
+   {
+    "t": "MU",
+    "name": "Micron Technology Inc",
+    "w": 4.4552103
+   },
+   {
+    "t": "JNJ",
+    "name": "Johnson & Johnson",
+    "w": 4.40243
+   },
+   {
+    "t": "AMD",
+    "name": "Advanced Micro Devices Inc",
+    "w": 3.9724500000000003
    }
   ],
   "QUAL": [
@@ -194,27 +194,27 @@
    {
     "t": "MSI",
     "name": "Motorola Solutions Inc",
-    "w": 1.6771999999999998
+    "w": 1.54353
+   },
+   {
+    "t": "CVX",
+    "name": "Chevron Corp",
+    "w": 1.52475
    },
    {
     "t": "CB",
     "name": "Chubb Ltd",
-    "w": 1.61793
+    "w": 1.50563
    },
    {
     "t": "BRK-B",
     "name": "Berkshire Hathaway Inc Class B",
-    "w": 1.61414
-   },
-   {
-    "t": "MCK",
-    "name": "McKesson Corp",
-    "w": 1.6016800000000002
+    "w": 1.47952
    },
    {
     "t": "WELL",
     "name": "Welltower Inc",
-    "w": 1.56788
+    "w": 1.46943
    }
   ],
   "SCHD": [
